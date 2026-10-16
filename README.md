@@ -1,5 +1,12 @@
 # Neon Cube Runner 🌟
 
+[![RepoGrade](https://www.repo-grade.com/api/badge/syasj/neon-cube-runner)](https://www.repo-grade.com/report/syasj/neon-cube-runner)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow.svg)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![HTML5 Canvas](https://img.shields.io/badge/HTML5-Canvas-orange.svg)](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)
+[![Zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)](index.html)
+[![Last commit](https://img.shields.io/github/last-commit/SYasJ/neon-cube-runner)](https://github.com/SYasJ/neon-cube-runner/commits/main)
+
 A fast-paced 3D tunnel racing game built with HTML5 Canvas and JavaScript. Dodge obstacles, collect power-ups, and survive as long as you can in this neon-lit cyberpunk world!
 [Gameplay Screenshot 1](https://github.com/SYasJ/neon-cube-runner/blob/main/Game%20Play%20Screen.png)
 *Visual: 3D tunnel with neon obstacles*
@@ -24,7 +31,7 @@ A fast-paced 3D tunnel racing game built with HTML5 Canvas and JavaScript. Dodge
 1. **Download the file**
    ```bash
    # Clone or download index.html
-   wget https://github.com/yourusername/neon-cube-runner/raw/main/index.html
+   wget https://github.com/SYasJ/neon-cube-runner/raw/main/index.html
    ```
 
 2. **Open in browser**
@@ -187,7 +194,7 @@ All assets are procedurally generated:
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/yourusername/neon-cube-runner.git
+   git clone https://github.com/SYasJ/neon-cube-runner.git
    cd neon-cube-runner
    ```
 
@@ -248,8 +255,7 @@ If you enjoy this game, please:
 
 For questions, suggestions, or bug reports:
 
-- GitHub Issues: [github.com/yourusername/neon-cube-runner/issues](https://github.com/yourusername/neon-cube-runner/issues)
-- Twitter: [@yourhandle](https://twitter.com/yourhandle)
+- GitHub Issues: [github.com/SYasJ/neon-cube-runner/issues](https://github.com/SYasJ/neon-cube-runner/issues)
 
 ---
 
